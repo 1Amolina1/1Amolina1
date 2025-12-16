@@ -1,16 +1,13 @@
-## Hi there 👋
+## 👋 Hola, soy Arnau
 
-<!--
-**1Amolina1/1Amolina1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estoy estudiando un CFGM de Sistemas Microinformáticos y Redes (SMR). Ahora mismo estoy enfocado en el instituto y en aprender bien las bases, haciendo proyectos sencillos y prácticos.
 
-Here are some ideas to get you started:
+### 🚧 En qué estoy trabajando ahora
+- Proyectos y prácticas del CFGM de SMX  
+- Mejorar mis conocimientos en desarrollo web y programación
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Herramientas que uso
+- JavaScript  
+- HTML y CSS  
+- Python  
+- Git y GitHub
